@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.6",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/falahhhhhhh599-cmd/om-yakeen-updates/releases/download/v1.0.6/om-yakeen.apk",
-  "sha256": "DD2698BA4C729C5DCBE4FC5CA5D918D99151A19ADFE42595C2F0CC0C7EC7E8AE",
-  "releaseNotes": "الإصدار الرسمي 1.0.6 من تطبيق أم يقين للاستخارة الشرعية – زهور الجنان."
+  "versionName": "1.0.7",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/falahhhhhhh599-cmd/om-yakeen-updates/releases/download/v1.0.7/om-yakeen.apk",
+  "sha256": "975838397309E8C3DBF3D362D429886A03527D6A5775BAC347DADC3C29DEE614",
+  "releaseNotes": "إضافة إمكانية حذف ملفات الأشخاص مع الحفاظ على جميع المواعيد والحجوزات."
 }
